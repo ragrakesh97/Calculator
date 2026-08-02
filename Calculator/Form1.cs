@@ -12,6 +12,7 @@ namespace Calculator
 {
     public partial class Form1 : Form
     {//added commentssssss
+        //anotehr coommmenrt
         double totalSum = 0;
         string inputvalue;
         bool operationCondition = false;
