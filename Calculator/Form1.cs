@@ -11,7 +11,7 @@ using System.Windows.Forms;
 namespace Calculator
 {
     public partial class Form1 : Form
-    {
+    {//added commentssssss
         double totalSum = 0;
         string inputvalue;
         bool operationCondition = false;
